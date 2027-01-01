@@ -1,0 +1,19 @@
+{
+  "name": "pinepix-remote",
+  "interface": {
+    "displayName": "Pine Pix Remote"
+  },
+  "plugins": [
+    {
+      "name": "pinepix-remote",
+      "category": "Creativity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pinepix-remote"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      }
+    }
+  ]
+}

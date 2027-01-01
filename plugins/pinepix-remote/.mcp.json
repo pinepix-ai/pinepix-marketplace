@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pinepix": {
+      "url": "https://api.pinepixai.com/mcp",
+      "scopes": [
+        "account:read",
+        "media:read",
+        "media:write",
+        "project:read",
+        "project:write"
+      ]
+    }
+  }
+}
